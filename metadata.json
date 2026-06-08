@@ -1,0 +1,6 @@
+{
+  "name": "Smart Closet Pro",
+  "description": "An elegant smart closet organizer and weekly outfit planner with local matching algorithms and custom Firebase Firestore database syncing bounds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
